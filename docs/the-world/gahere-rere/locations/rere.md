@@ -1,4 +1,4 @@
-placeholderThe rhythmic thumping of drums and the rich smell of roasting spiced fish drifted through the woven reed walls of the stilt-cabana. Outside, the beach was ablaze with massive bonfires, casting wild, flickering shadows over the half-elves dancing in the bioluminescent surf.
+The rhythmic thumping of drums and the rich smell of roasting spiced fish drifted through the woven reed walls of the stilt-cabana. Outside, the beach was ablaze with massive bonfires, casting wild, flickering shadows over the half-elves dancing in the bioluminescent surf.
 
 "How about this," Zara’s low, melodious voice cut through the noise of the beach party as she consulted her meticulous notes. "Gahere-Rere is a massive archipelago situated slightly south of the equator. Navigators must be warned: visual confirmation of the tree line requires an additional seven days of grueling sailing. Furthermore, extreme magnetic instability renders compasses useless." She paused, her quill hovering. "Under a black sky, true navigators must read the deep currents. You steer by the bioluminescent jellyfish migrations, glowing rivers beneath the hull."
 

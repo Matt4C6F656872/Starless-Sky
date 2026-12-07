@@ -10,6 +10,7 @@ nav:
     - Wahda:
       - Overview: the-world/wahda/index.md
       - Locations:
+        - Overview: the-world/wahda/locations/index.md
         - Wahda: the-world/wahda/locations/wahda.md
         - Alhir-Alhar: the-world/wahda/locations/alhir-alhar.md
         - Temple of the Sun: the-world/wahda/locations/temple-of-the-sun.md
@@ -31,6 +32,9 @@ nav:
       - Overview: the-world/gahere-rere/index.md
       - Locations:
         - Gahere-Rere Locations: the-world/gahere-rere/locations/index.md
+        - Rere: the-world/gahere-rere/locations/rere.md
+  - Memories of Dunya:
+    - Timeline: Memories of Dunya/Memories of Dunya - Timeline.md
   - The Sun:
     - Overview: the-sun/index.md
   - The Moon:
@@ -126,6 +130,5 @@ plugins:
 
 extra_javascript:
   - javascripts/mathjax.js
-  - https://polyfill.io/v3/polyfill.min.js?features=es6
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
   - https://unpkg.com/mermaid/dist/mermaid.min.js
