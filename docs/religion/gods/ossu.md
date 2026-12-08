@@ -1,8 +1,10 @@
 # Ossu
 
-![Orthodox desert depiction of Ossu](../../assets/ossu.jpg){ width="340" }
+<div class="profile-header" markdown="1">
 
-*An orthodox temple painting of Ossu as venerated across Alhar and the Great Wahda Desert.*
+![Ossu](../../assets/ossu.jpg)
+
+<div class="profile-info" markdown="1">
 
 | Attribute | Details |
 | :--- | :--- |
@@ -14,12 +16,15 @@
 
 Ossu is the supreme deity of the modern pantheon and the source of [The Sun](../../the-sun/index.md)'s light and warmth. Across Wahda, mortals hold that all arcane and divine power flows from his radiance, summed up in the proverb: "The sun shines for all." Worshipped in distinct ways by desert nomads, sea merchants, and mountain clans alike, his priesthood in Alhar shapes the laws and calendars of civilized lands.
 
-> *From Of Sun, Moon, and People — Karem Shamsahl (c. 500 years ago):*
+</div>
+</div>
+
+> *From Of Sun, Moon, and People (Karem Shamsahl, c. 500 years ago):*
 > *"The orthodox priests claim Ossu demands strict discipline, but the desert nomads know he simply enjoys a good glass of water evaporating in the noonday heat. He provides the light; we merely pay the tab."*
 
 ## Worship and Daily Rituals
 
-Across arid cities and caravan camps alike, households mark each day by setting a glass or clay jug of fresh water outdoors in the sunlight to evaporate. In a desert world where clean water carries real cost, the ritual serves as an everyday sacrifice—giving the sun god a drink in gratitude for light and safety.
+Across arid cities and caravan camps alike, households mark each day by setting a glass or clay jug of fresh water outdoors in the sunlight to evaporate. In a desert world where clean water carries real cost, the ritual serves as an everyday sacrifice, giving the sun god a drink in gratitude for light and safety.
 
 The fourth intercalary holiday of the year, **The Week of the Sun** (known regionally as *Daybreak*, *The Day of Zenith*, or *The Festival of the Eternal Flame*), falls for five days after the fourth month at the height of summer. Ordinary labor halts across Wahda. Worshippers observe daytime fasting and purification rites under the open glare, then gather at dusk for street feasts, music, and athletic contests. The week also coincides with the Coronation of the Daughter of the Sun in Alhar.
 
@@ -28,7 +33,7 @@ The greatest act of devotion is **The Rhilat**, a grueling pilgrimage across the
 ## Clergy and Orders
 
 * **The Daughter of the Sun:** The elected queen who governs Alhar from the upper city palace, wearing a ruby-crowned tiara that echoes Ossu's sacred emblem.
-* **The Clergy of Alhar:** Headquartered at the Main Temple of Ossu above the First Circle of Truth, Sunpriests lead civic worship while Relic-Testers inspect ancient artifacts recovered from ruins. The testers permit *Archeomagic*—items woven with solar power that fall dormant during moonless nights—and confiscate *Archeotech*, relics condemned as heresy for operating independently of Ossu's light.
+* **The Clergy of Alhar:** Headquartered at the Main Temple of Ossu above the First Circle of Truth, Sunpriests lead civic worship while Relic-Testers inspect ancient artifacts recovered from ruins. The testers permit *Archeomagic* (items woven with solar power that fall dormant during moonless nights) and confiscate *Archeotech*, relics condemned as heresy for operating independently of Ossu's light.
 * **The Sharat:** Elite desert warriors and mages barracked in lower [Alhir-Alhar](../../the-world/wahda/locations/alhir-alhar.md) and desert fortresses who guard pilgrimage routes and borders in Ossu's name.
 * **The Unseen Flame:** Alhar's inquisitors and daemon-hunters, who enforce solar orthodoxy and patrol the dark streets during the Night of the Black Sky.
 
