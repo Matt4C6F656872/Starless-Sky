@@ -1,112 +1,41 @@
-A huge port city to the south of the great desert.
+# TeWhanga
 
-TeWhanga glitters like the sea under the sun, where dunes meet water. Climbing one of the thousand white towers adorned with colorful mosaics in the harbor city, one can see for miles. Guilds haggle in deep shaded alleys, ships rock softly in the harbor, caravans arrive and leave the city. The glittering city is the gateway to the world: There is constant movement, trade, and adventure.
+| Attribute | Details |
+| :--- | :--- |
+| **Region** | South-South-West Wahda |
+| **Continent** | [Wahda](../index.md) |
+| **Government** | Plutocracy (Merchant City Council) |
+| **Population** | 780,000 (40% Human, 23% Halfling, 17% Gnome, 15% Half-Elf, 5% Other) |
+| **Climate** | Coastal / Tropical |
+| **Known Aliases** | The Glittering Gateway |
 
-## General Information
+TeWhanga, known as the Glittering Gateway, sits on the south-south-west coast of Wahda where the sweeping dunes of the Great Desert meet the ocean. Serving as the primary maritime port linking the central continent to the southern hemisphere, it is a wealthy cosmopolitan metropolis of a thousand white towers, blue mosaics, fine ceramics, and bioluminescent algae canals.
 
-| Field              | Details       |
-| ------------------ | ------------- |
-| **Continent**      | Wahda         |
-| **Region**         | South         |
-| **Country/Empire** | /             |
-| **Founded**        | Unknown       |
-| **Population**     | 780.000       |
-| **Races (%)**      |               |
-| Humans             | 40            |
-| Halflings          | 23            |
-| Gnomes             | 17            |
-| Halfelves          | 15            |
-| Other              | 5             |
+> *From Of Sun, Moon, and People (Karem and Zara Shamsahl, c. 500 years ago):*
+> *"TeWhanga is where the desert finally takes a bath! The bathhouses, the glowing canals, the endless wine, it is a paradise, Zara."*
+> *"It is a logistical choke point, Karem. Every crate moving south passes through those docks, and the Merchant City Council takes a cut of every single one."*
 
-## Geography
+## Geography and Atmosphere
 
-| Field              | Details                        |
-|--------------------|--------------------------------|
-| **Climate**        |                                |
-| **Terrain**        |                                |
-| **Major Landmarks**|                                |
-| - Landmark 1       |                                |
-| - Landmark 2       |                                |
-| - Landmark 3       |                                |
-| **Natural Resources** |                            |
+White stone towers clad in glazed blue tile catch the sun by day, while canals glowing with bioluminescent algae illuminate the city's waterways after dusk. Salty sea breezes mingle with exotic spices and the sulfurous warmth rising from TeWhanga's famous geothermal bathhouses. On the Night of the Black Sky, ships remain grounded in harbor while the glowing algae canals provide the only dim light across locked-down piers.
 
-## Governance
+## Culture and Governance
 
-| Field              | Details                        |
-|--------------------|--------------------------------|
-| **Government Type**|                                |
-| **Current Leader** |                                |
-| **Major Factions/Organizations** |                  |
-| - Faction 1        |                                |
-| - Faction 2        |                                |
-| - Faction 3        |                                |
+TeWhanga is governed by the **Merchant City Council**, a plutocratic assembly of shipping magnates and guild leaders who convene around the **Third Circle of Truth**. Maritime trade and naval supremacy shape daily politics, taxing every vessel bound for the southern seas. TeWhanga also hosts the grandest celebrations of [Shia](../../../religion/gods/shia.md)'s *Week of the Tide*, filling the harbor with boat races and water-combat games.
 
-## Economy
+## Districts and Points of Interest
 
-| Field              | Details                        |
-|--------------------|--------------------------------|
-| **Major Industries** |                              |
-| **Trade**          |                                |
-| - Imports          |                                |
-| - Exports          |                                |
-| **Currency**       |                                |
+* **The Grand Docks:** Sprawling piers hosting vessels from across Wahda, including the drydock where the damaged warship *Krakenbane* rests as the sole survivor of a northern Kraken attack.
+* **The Mosaic Quarters:** Residential towers of white stone, blue ceramic tile, and artisan workshops.
+* **The Geothermal Baths:** Volcanic bathhouses fed by subterranean heat alongside the glowing canals.
+* **Temple of a Thousand Tides:** A grand coastal temple dedicated to [Shia](../../../religion/gods/shia.md), The Thousandfold Sea.
+* **The Night Pearl Bazaar:** A sprawling nocturnal market rumored to trade in rare curiosities, secrets, and unregulated goods away from council tax collectors.
 
-## Military
+## Travel and Trade Routes
 
-| Field              | Details                        |
-|--------------------|--------------------------------|
-| **Defense Forces** |                                |
-| - Army             |                                |
-| - Navy             |                                |
-| - Special Units    |                                |
-| **Major Fortifications** |                          |
-| - Fortification 1  |                                |
-| - Fortification 2  |                                |
+* **To [Gahere-Rere](../../gahere-rere/index.md):** Maritime trade lanes crossing the south-east ocean toward the Half-Elven archipelago.
+* **To [The Badlands](../../badlands/index.md):** Treacherous southern sea routes leading toward the cursed coast of [Mika](../../badlands/locations/mika.md).
 
-## Society and Culture
+## Recent Accounts and Party Findings
 
-| Field              | Details                        |
-|--------------------|--------------------------------|
-| **Languages Spoken** |                              |
-| **Religions Practiced** |                          |
-| **Festivals and Holidays** |                       |
-| - Festival 1       |                                |
-| - Festival 2       |                                |
-| **Education**      |                                |
-| **Notable Architecture** |                         |
-
-## History
-
-| Field              | Details                        |
-|--------------------|--------------------------------|
-| **Founding Myth/Legend** |                         |
-| **Significant Historical Events** |                |
-| - Event 1          |                                |
-| - Event 2          |                                |
-| - Event 3          |                                |
-
-## Important Personalities
-
-| Field              | Details                        |
-|--------------------|--------------------------------|
-| **Historical Figures** |                            |
-| - Figure 1         |                                |
-| - Figure 2         |                                |
-| **Current Influential Figures** |                  |
-| - Figure 1         |                                |
-| - Figure 2         |                                |
-
-## Miscellaneous
-
-| Field              | Details                        |
-|--------------------|--------------------------------|
-| **Common Sayings/Mottos** |                        |
-| **Legends and Myths** |                             |
-| **Local Cuisine**  |                                |
-| **Notable Laws/Customs** |                         |
-
-## Map and Images
-- ![Map](path/to/map.png)
-- ![Cityscape](path/to/cityscape.png)
-
----
+<!-- Record dockside rumors, syndicate leads, or discoveries made by the party. -->

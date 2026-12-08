@@ -11,12 +11,18 @@ nav:
       - Overview: the-world/wahda/index.md
       - Locations:
         - Overview: the-world/wahda/locations/index.md
-        - Wahda: the-world/wahda/locations/wahda.md
         - Alhir-Alhar: the-world/wahda/locations/alhir-alhar.md
         - Temple of the Sun: the-world/wahda/locations/temple-of-the-sun.md
         - The Vale: the-world/wahda/locations/the-vale.md
         - Brin's Forest: the-world/wahda/locations/brins-forest.md
+        - The Paths: the-world/wahda/locations/the-paths.md
         - TeWhanga: the-world/wahda/locations/tewhanga.md
+    - The Halflands:
+      - Overview: the-world/the-halflands/index.md
+    - The Northern Principalities:
+      - Overview: the-world/the-northern-principalities/index.md
+    - The Mountains of the Fringe:
+      - Overview: the-world/the-mountains-of-the-fringe/index.md
     - Badlands:
       - Overview: the-world/badlands/index.md
       - Locations:
@@ -31,7 +37,8 @@ nav:
     - Gahere-Rere:
       - Overview: the-world/gahere-rere/index.md
       - Locations:
-        - Gahere-Rere Locations: the-world/gahere-rere/locations/index.md
+        - Overview: the-world/gahere-rere/locations/index.md
+        - Gahere: the-world/gahere-rere/locations/gahere.md
         - Rere: the-world/gahere-rere/locations/rere.md
   - Memories of Dunya:
     - Timeline: Memories of Dunya/Memories of Dunya - Timeline.md

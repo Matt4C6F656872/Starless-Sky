@@ -1,141 +1,48 @@
-The text below is largely placeholder and test, do not read too much into districts and descriptions!
-## Map and Images
-- ![Map](path/to/map.png)
-- ![Cityscape](path/to/cityscape.png)
-## Alhir-Alhar
-The dual desert rose, the jewel of Wahda: twin city, capital of humanity, and essentially the seat of the first son of the sun. Out of fear of fulfilling the prophecy of Wahda’s downfall, Alhir-Alhar has always been ruled only by queens, the daughters of the sun. In Alhir-Alhar, Ossu is especially worshipped, and his priests ensure the observance of law and order. Tributes are collected here from all over the world, princes and kings are legitimized, customs are taught and celebrated, and the glory of Ossu is celebrated.
+# Alhir-Alhar
 
-While Alhir is busy during the day, and discussions from the royal palace and chants from the temples become increasingly deafening with the heat, the night cools all this down, and celebrations rise in the roof gardens and teahouses of Alhar on the other side of the river. Armed with cushions, tea, and hookahs, the inhabitants of the twin city maintain good conversations, admire the moon, and observe the palace of the daughter of the sun, which is never darkened by thousands of candles and torches.
-## Alhir-Alhar
+| Attribute | Details |
+| :--- | :--- |
+| **Region** | North-Eastern Wahda |
+| **Continent** | [Wahda](../index.md) |
+| **Government** | Theocratic Monarchy |
+| **Leader** | The Daughter of the Sun (Elected Queens) |
+| **Population** | 2,500,000 (85% Human, 15% Other) |
+| **Climate** | Arid desert |
+| **Known Aliases** | The Twin Desert Rose; Alhar (Upper Holy City) and Alhir (Lower Mercantile City) |
 
-### General Information
+Alhir-Alhar, known as the Twin Desert Rose, is the capital of humanity, standing deep in the north-eastern desert where a city of two and a half million souls seems impossible. Divided into two distinct halves by the Taraih Rahmatar, an inland-flowing river whose mist elevates the mood of those along its banks, the metropolis balances rigid temple authority above with thriving nocturnal trade below. Princes and kings from across Wahda trace their legitimacy to Alhir-Alhar, where tributes are gathered and customs are set.
 
-|Field|Details|
-|---|---|
-|**Continent**|Wahda|
-|**Region**|Northwestern Edge|
-|**Country/Empire**|/|
-|**Founded**|Unknown|
-|**Population**|2,500,000|
-|**Races (%)**||
-|Humans|85|
-|Other|15|
+> *From Of Sun, Moon, and People (Karem and Zara Shamsahl, c. 500 years ago):*
+> *"If you want the true pulse of the Twin Rose, Zara, you don't look at the temples. You sit in a rooftop cafe in Alhir with a waterpipe and listen to the bazaar."*
+> *"I prefer to look at the tax ledgers. The Holy City may pray by day, Karem, but the Mercantile City funds their incense by night."*
 
-### Geography
+## Geography and Atmosphere
 
-|Field|Details|
-|---|---|
-|**Climate**|Arid desert climate with hot days and cool nights|
-|**Terrain**|Desert with oases and riverbanks|
-|**Major Landmarks**||
-|- Main Temple of Ossu||
-|- Grand Bazaar||
-|- Palace of the Daughter of the Sun||
-|**Natural Resources**||
-|- Spices||
-|- Precious Metals||
-|- Textiles||
+The Taraih Rahmatar splits the city cleanly between stone cliffside and riverbanks. **Alhar (the Upper Holy City)** rises upon mountain bedrock, bustling by day with temple bells, royal decrees, and scholarly debates, then burning with thousands of candles and torches through the night so the Palace of the Daughter of the Sun never goes dark. Across the river, **Alhir (the Lower Mercantile City)** cools off after sunset and comes alive with rooftop gardens, cushioned cafes, waterpipes, and Alharan Delights.
 
-### Governance
+During the monthly Night of the Black Sky, the entire metropolis locks down. Inquisitors of the Unseen Flame patrol dark streets on foot, hunting daemons and heretics until sunrise restores solar magic.
 
-|Field|Details|
-|---|---|
-|**Government Type**|Theocratic Monarchy|
-|**Current Leader**|Daughter of the Sun|
-|**Major Factions/Organizations**||
-|- Priests of Ossu||
-|- Merchant Guilds||
-|- Artisan Guilds||
+## Culture and Governance
 
-### Economy
+Out of reverence and fear of an ancient downfall prophecy ("The first son of Wahda, broken on the altar of the false god..."), Alhir-Alhar has always been ruled exclusively by elected queens bearing the title **Daughter of the Sun**. The current monarch, Queen Meridia, governs alongside the **Clergy of Alhar**, whose Sunpriests lead daily worship while Relic-Testers inspect recovered ruins, permitting solar *Archeomagic* and confiscating heretical *Archeotech*.
 
-| Field                | Details                                                |
-| -------------------- | ------------------------------------------------------ |
-| **Major Industries** | Trade, craftsmanship, agriculture                      |
-| **Trade**            |                                                        |
-| - Imports            | Exotic goods, foodstuffs, luxury items                 |
-| - Exports            | Spices, textiles, precious metals, enchanted artifacts |
-| **Currency**         | Thallas                                                |
+Below the cliffs, Alhir serves as the primary hub of human commerce, trading in Thallas, spices, textiles, precious metals, and artisan crafts. It also houses the main barracks of **The Sharat**, elite desert warriors and mages whose shared service across borders prevents wars between Wahdan states.
 
-### Military
+## Districts and Points of Interest
 
-| Field                    | Details                          |
-| ------------------------ | -------------------------------- |
-| **Defense Forces**       |                                  |
-| Army                     | City Guard, Royal Legion, Sharat |
-| Navy                     | -                                |
-| Special Units            | Temple Guardians, Firekeepers    |
-| **Major Fortifications** |                                  |
-| Walls of Alhar           |                                  |
-| Fortress of the Sun      |                                  |
+* **Upper City (Alhar):**
+  * **Main Temple of Ossu:** Seat of the Clergy of Alhar, built directly over the **First Circle of Truth**.
+  * **Palace of the Daughter of the Sun:** Royal residence and court of Queen Meridia.
+  * **The Scholars' Haven:** Cloistered academy for theology, law, and relic examination.
+* **Lower City (Alhir):**
+  * **The Bazaar:** The sprawling heart of Wahdan commerce. Everyday folk simply call it **The Bazaar**, official temple ledgers title it *The Court of Sun and Stone* in honor of [Ossu](../../../religion/gods/ossu.md) and [Grumma](../../../religion/gods/grumma.md), and old river charters and merchant guilds still refer to it as *The Rahmatar Terminus*.
+  * **Caravanserai and Artisan Workshops:** Guild halls, spice warehouses, and rooftop cafes along the river.
+  * **Barracks of the Sharat:** Training grounds and quarters for the desert peacekeepers.
 
-### Society and Culture
+## Travel and Trade Routes
 
-| Field                         | Details                                 |
-| ----------------------------- | --------------------------------------- |
-| **Languages Spoken**          | High-Alharan                            |
-| **Religions Practiced**       | Worship of Ossu                         |
-| **Festivals and Holidays**    |                                         |
-| Festival of the Eternal Flame |                                         |
-| Market Day                    |                                         |
-| **Education**                 | Public schools, temples, private tutors |
-| **Notable Architecture**      |                                         |
-| Temple of the sun             |                                         |
-| Multi-story libraries         |                                         |
-| Ancient catacombs             |                                         |
+* **To [The Great Wahda Desert](../index.md):** Karwan-Bashi caravan trails leading south-west into the dune sea toward [The Vale](the-vale.md) and the [Temple of the Sun](temple-of-the-sun.md).
 
-### City Makeup and Districts
+## Recent Accounts and Party Findings
 
-#### Alhir (Lower City)
-
-| District               | Description                                                                                            |
-| ---------------------- | ------------------------------------------------------------------------------------------------------ |
-| **Grand Bazaar**       | Bustling market with spices, textiles, and exotic goods. Features the Grand Fountain at its center.    |
-| **Merchant Quarter**   | Teahouses, shisha lounges, and trade guilds. The heart of commerce and social interaction.             |
-| **Artisan District**   | Workshops for craftsmen, from blacksmiths to potters. Known for its vibrant street art and sculptures. |
-| **Military Barracks**  | Home to the City Guard and Royal Legion. Features training grounds, armories and shrines.              |
-| **Riverside Quarters** | Residential area for traders and their families. Lush gardens and community parks along the riverbank. |
-
-#### Alhar (Upper City)
-
-|District|Description|
-|---|---|
-|**Temple District**|Houses the Main Temple of Ossu and numerous smaller shrines. Known for its serene gardens and reflective pools.|
-|**Government Quarter**|Contains the Palace of the Daughter of the Sun, administrative buildings, and the Hall of Justice.|
-|**Scholars' Haven**|Libraries, academies, and the Grand Observatory. Intellectual hub where scholars and students gather.|
-|**Noble Residences**|Luxurious homes of the nobility and high-ranking officials. Features private gardens and courtyards.|
-|**Sunlit Plazas**|Public squares adorned with statues and fountains. Popular for festivals, ceremonies, and social gatherings.|
-
-### History
-
-| Field                             | Details                                                                                |
-| --------------------------------- | -------------------------------------------------------------------------------------- |
-| **Founding Myth/Legend**          | Alhir-Alhar was constructed at the dawn of time, when the first men appeared in Wahda. |
-| **Significant Historical Events** |                                                                                        |
-|                                   |                                                                                        |
-| Siege of Alhar                    |                                                                                        |
-| Construction of the Grand Bazaar  |                                                                                        |
-|                                   |                                                                                        |
-
-### Important Personalities
-
-| Field                                                     | Details |
-| --------------------------------------------------------- | ------- |
-| **Historical Figures**                                    |         |
-| - First Daughter of the Sun                               |         |
-| -                                                         |         |
-| **Current Influential Figures**                           |         |
-| - Daughter of the Sun (current regent)                    |         |
-| - High Priestess of Ossu                                  |         |
-| - Master Merchant Jafar al-Malik                          |         |
-| - General Tariq ibn Ziyad (Commander of the Royal Legion) |         |
-| - Scholar Miriam al-Hakim (Head of the Grand Library)     |         |
-
-### Miscellaneous
-
-| Field                     | Details                                                                       |
-| ------------------------- | ----------------------------------------------------------------------------- |
-| **Common Sayings/Mottos** | "By the light of Ossu," "May your path be lit."                               |
-| **Legends and Myths**     | Legend of the Eternal Flame, Myth of the Firekeeper                           |
-| **Local Cuisine**         | Spiced lamb, honey cakes, pomegranate wine                                    |
-| **Notable Laws/Customs**  | Laws against extinguishing public fires, mandatory education for all children |
+<!-- Record newly uncovered city rumors, guild disputes, or discoveries made by the party. -->
