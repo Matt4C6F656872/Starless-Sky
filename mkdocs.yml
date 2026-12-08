@@ -42,9 +42,10 @@ nav:
   - Religion:
     - Overview: religion/index.md
     - Gods:
+      - Overview: religion/gods/index.md
+      - Ossu: religion/gods/ossu.md
       - Akadi: religion/gods/akadi.md
       - Grumma: religion/gods/grumma.md
-      - Ossu: religion/gods/ossu.md
       - Shia: religion/gods/shia.md
       - The Black Sky: religion/gods/the-black-sky.md
     - Saints:
