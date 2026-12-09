@@ -1,0 +1,39 @@
+.profile-header {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  margin-bottom: 1.25rem;
+}
+
+.profile-header > p:first-child {
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.profile-header img {
+  width: 260px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  display: block;
+}
+
+.profile-header .profile-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.profile-header .profile-info > :first-child {
+  margin-top: 0;
+}
+
+@media (max-width: 768px) {
+  .profile-header {
+    flex-direction: column;
+  }
+
+  .profile-header img {
+    width: 100%;
+    max-width: 320px;
+  }
+}
