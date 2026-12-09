@@ -19,8 +19,8 @@ The Dead Watcher, known across northern parishes as The Robed One or The Hooded 
 </div>
 </div>
 
-> *From Of Sun, Moon, and People (Zara Shamsahl, c. 500 years ago):*
-> *"The northern crypts are built deep to preserve space, plunging into pure darkness. Weirdly enough, the litanies to the Robed One are mathematically precise. I understand that music is nothing but math, but I am not sure the gravediggers and cryptkeepers do. I wonder why any of this is necessary."*
+> *From Of Sun, Moon, and People (c. 500 years ago):*
+> **Zara:** "The northern crypts are built deep to preserve space, plunging into pure darkness. Weirdly enough, the litanies to the Robed One are mathematically precise. I understand that music is nothing but math, but I am not sure the gravediggers and cryptkeepers do. I wonder why any of this is necessary."
 
 ## Veneration, Tokens, and Graveyard Superstitions
 

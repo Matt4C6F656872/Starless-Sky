@@ -19,8 +19,8 @@ Shia is the Goddess of Water, the Seas, Storms, Trade, Healing, and Destruction.
 </div>
 </div>
 
-> *From Of Sun, Moon, and People (Zara Shamsahl, c. 500 years ago):*
-> *"Sailors beg the Thousandfold Sea for mercy, fearing her volatile rage. Yet examining the structural damage to coastal ships, her storms strike with a sharp, directed kinetic force."*
+> *From Of Sun, Moon, and People (c. 500 years ago):*
+> **Zara:** "Sailors pray to the Lady as though she rages blind. Watch where a squall lands off the TeWhanga shoals, though: twice she snapped the masts off three smuggling cutters and left a grain barge floating untouched five cables away."
 
 ## Worship, Washing Rituals, and Daily Offerings
 
@@ -36,7 +36,7 @@ Across every continent, ordinary people routinely blame Shia for sudden storms a
 
 ## Myths and Folklore
 
-Popular tales link Shia to [The Raindancer](../saints/the-raindancer.md), a wanderer said to have sprung from Shia's tears of laughter while watching [Ossu](ossu.md) dance at the dawn of time. Far inland in [The Lost Mountains](../../the-world/the-lost-mountains/index.md), local legend holds that the five towering spires known as the Five Pillars commemorate a week-long trial of strength between [Grumma](grumma.md) and a mortal challenger, cheered by Shia's thunderous applause, an event the peaks still echo with rockslides and tremors.
+Popular tales link Shia to [The Raindancer](../saints/the-raindancer.md), a wanderer said to have sprung from Shia's tears of laughter while watching [Ossu](ossu.md) dance at the dawn of time. Far inland in [The Lost Mountains](../../the-world/the-lost-mountains/index.md), local legend holds that the five towering spires known as the Five Pillars commemorate a ten-day trial of strength between [Grumma](grumma.md) and a mortal challenger, cheered by Shia's thunderous applause, an event the peaks still echo with rockslides and tremors.
 
 ## Recent Accounts and Party Findings
 

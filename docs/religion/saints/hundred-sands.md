@@ -10,24 +10,19 @@
 | **Affiliation** | Giant Caravans |
 | **Public Status** | Mythological |
 
-This desert spirit made saint knows the names of a hundred kinds of sand, granting them mastery over all of them. Hundred Sands dwells in the deep desert, and can also appear as a sand whirl along beaches.
+This desert spirit made saint knows the names of a hundred kinds of sand, which has made them master over all of them. Hundred Sands dwells in the desert, but can also appear as a sand whirl at beaches.
 
-> *"The giant scholars claim Hundred Sands memorized the weight and sound of every single grain in the deep desert. I just know his carved likenesses are excellent navigational landmarks when the wind erases the dunes."*
->
-> Zara Shamsahl, *Of Sun, Moon, and People*
+> *From Of Sun, Moon, and People (c. 500 years ago):*
+> **Zara:** "The giant scholars claim Hundred Sands memorized the weight and hiss of every grain in the deep desert. I care less for their poetry than for those forty-foot stone markers he left behind; when wind erases every dune overnight, his carved silhouettes are the only bearings left on land."
 
 ## Veneration and Offerings
 
-Peaceful stone-caravan giants and nomadic desert tribes revere Hundred Sands across the arid expanses of [Wahda](../../the-world/wahda/index.md). Worshippers leave massive, precisely hewn stone blocks at the base of desert mountains as offerings of respect. In art, the saint appears as monumental cliff-sized silhouettes carved directly into natural rock formations.
+Stone-caravan giants and desert nomads leave heavy, cleanly squared stone blocks at the base of desert ridges as offerings of respect. In giant art, Hundred Sands appears as monumental silhouettes carved straight into cliff walls and lonely desert spires.
 
-## Sanctifying Deeds and Legacy
+## Relations with Other Saints
 
-Legend credits Hundred Sands with shaping the great dunes and carving desert cliffs across Wahda. Modern giant caravans continue to raise monuments and trace ancestral routes to honor their craft of stone and sand. Despite shared reverence among mountain and desert tribes, their relationship with [He Whose Steps Loosens Stones](he-whose-steps-loosens-stones.md) remains strained, reflecting the old friction between shifting dunes and rigid stone peaks.
-
-## Shrines and Relics
-
-Immense stone monoliths and wind-carved deep-desert landmarks serve as shrines and orientation markers for travelers crossing unmarked dunes.
+Modern giant caravans still raise route-markers and haul stone across Wahda to honor Hundred Sands' mastery over shifting sand. Yet their relationship with [He Whose Steps Loosens Stones](he-whose-steps-loosens-stones.md) remains strained, reflecting old friction between loose dunes and rigid mountain rock.
 
 ## Recent Accounts and Party Findings
 
-No recent sightings or caravan encounters with Hundred Sands have entered public record.
+<!-- Record deep-desert sightings, giant monuments, or discoveries made by the party. -->

@@ -14,13 +14,13 @@
 | **Holiday Week** | The Week of the Moon (five days after Month 6: *Blue Night*, *Whispermoon*, or *The Night of a Thousand Lights*) |
 | **Seat** | Her palace on [The Moon](../../the-moon/index.md) |
 
-Akadi is the Goddess of the Moon, Night, Knowledge, Curiosity, Creativity, and Children. Subordinate to [Ossu](ossu.md), she governs the gentle moonlight that cools the desert night and reflects solar power across Wahda. Mortals honor her as the patron of Magic Instruction, crediting her Lunar Wisdom with the calm cognitive discipline needed to shape raw solar radiance into structured spells.
+Akadi is the Goddess of the Moon, Night, Knowledge, Curiosity, Creativity, and Children. Subordinate to [Ossu](ossu.md), she governs the gentle moonlight that cools the desert night and reflects solar power across Wahda. Mortals honor her as the patron of Magic Instruction, crediting her Lunar Wisdom with the calm focus needed to shape raw solar radiance into structured spells.
 
 </div>
 </div>
 
-> *From Of Sun, Moon, and People (Zara Shamsahl, c. 500 years ago):*
-> *"Akadi’s clerics speak endlessly of lunar grace and poetic wisdom, but charting the tides proves her true power is pure, calculated gravitational manipulation. Her magic is mathematics disguised as poetry."*
+> *From Of Sun, Moon, and People (c. 500 years ago):*
+> **Zara:** "Akadi's clerics spend three chapters calling the moon a silver mirror of mercy. Out past the breakwater, mercy never kept a brig off a reef, though her tide tables haven't cost me a hull yet."
 
 ## Worship and Daily Rituals
 
@@ -38,7 +38,7 @@ Akadi resides in her palace on [The Moon](../../the-moon/index.md), and her devo
 
 Across Wahda, rabbits are known as Akadi's favored animals. Among adventurers and academic explorers, persistent rumors and superstitions hold that her white rabbits descend to leave hidden spell scrolls inside forgotten dungeons, along quiet city streets, and at the edges of forests for anyone brave enough to seek them or attentive enough to notice.
 
-According to these accounts, the rabbits always evade capture and return to the moon, though rare travelers swear they sometimes gather to rest together in open clearings under the full moon. A stubborn children's tale adds that one white rabbit is always trailed by a small yellow chick, a detail adults dismiss as a nursery story. Meanwhile, clergy, university scholars, and wizards remain sharply divided on whether the moon-rabbits are genuine divine messengers, clever folk tales, or wishful thinking.
+According to these accounts, the rabbits always evade capture and return to the moon, though rare travelers swear they sometimes gather to rest together in open clearings under the full moon. A stubborn children's tale adds that one white rabbit is always trailed by a small yellow chick, a detail adults dismiss as a nursery story. Meanwhile, clergy, university scholars, and wizards remain divided on whether the moon-rabbits are genuine divine messengers, folk tales, or wishful thinking.
 
 ## Recent Accounts and Party Findings
 

@@ -5,25 +5,25 @@
 | **Names** | Karem Shamsahl and Zara Shamsahl |
 | **Patron Deity** | [Ossu](../gods/ossu.md) |
 | **Domains** | Exploration, Horizons, Cartography |
-| **Symbol or Relic** | A spyglass and drawn map |
-| **Venerated In** | Ports, desert caravans, and trade routes across Wahda |
+| **Symbol / Relic** | A spyglass and hand-drawn map |
+| **Venerated In** | Ports, desert caravans, and trade roads across Wahda |
 
-Karem and Zara Shamsahl are reformed siblings (once a desert bandit and a feared pirate captain) whose travels, maps, and annotated guide *Of Sun, Moon, and People* sparked Wahda's Age of Exploration roughly five centuries ago. After experiencing the *Nida'hana* during their pilgrimage to the [Temple of the Sun](../../the-world/wahda/locations/temple-of-the-sun.md), they spent the rest of their lives charting the continents and seas and were later canonized together by the Daughter of the Sun.
+Five centuries ago, Karem and Zara Shamsahl walked out of the [Temple of the Sun](../../the-world/wahda/locations/temple-of-the-sun.md) changed people. A former desert bandit and a former pirate captain, they had taken the Rhilat pilgrimage more from habit than piety until the *Nida'hana* struck them beneath the mountain. Afterward they sold off their old loot, bought charts and pack beasts, and spent decades mapping the seas and caravan trails of Wahda before the Daughter of the Sun canonized them together.
 
-> *From Of Sun, Moon, and People (Foreword, c. 500 years ago):*
-> *"There was a time when we, Karem and Zara Shamsahl, knew only the limits of our own horizons."*
+> *Excerpt from Of Sun, Moon, and People (Foreword, c. 500 years ago):*
+> "There was a time when we, Karem and Zara Shamsahl, knew only the limits of our own horizons."
 
 ## Veneration and Offerings
 
-Sailors, caravan guides, cartographers, and adventurers honor the siblings before departing into unfamiliar territory. Navigators commonly recite passages from *Of Sun, Moon, and People* before weighing anchor or stepping off mapped roads, trusting in sharp observation and hard-won survival sense.
+Sailors, caravan scouts, and penniless adventurers call on the siblings before leaving mapped roads or crossing open water. Captains still keep battered copies of *Of Sun, Moon, and People* bolted to their chart tables, even though half the merchant houses named inside folded centuries ago and desert winds shifted every landmark in the western margins.
 
-## Sanctifying Deeds and Legacy
+## Two Voices in One Book
 
-Karem mapped the overland interiors while Zara charted coastlines, currents, and navigable rivers, documenting distant peoples and monuments across the shattered world. Their guide deliberately avoided dry sermonizing: Karem filled margins with tavern gossip, street food, and smuggling tips, while Zara countered with tariffs, wind charts, tidal math, and dry corrections. Their legacy lives on in every vessel leaving harbor and every traveler curious enough to cross an unmarked ridge.
+Karem walked overland trails while Zara sounded channels, estuaries, and reefs, trading quarrels in ink across the width of every chapter. Karem wrote down which temple roof gave the finest midnight view over Alhar, which oasis kitchen fed strangers before asking names, and which "sealed" pass actually had an easy goat-trail behind the ridge; Zara answered in smaller handwriting with berth fees in Thallas, reef soundings, and exact fines Karem racked up sneaking into places he had no business climbing. Where Karem lied about jumping forty-foot chasms, Zara wrote twenty-two in the margin.
 
 ## Shrines and Relics
 
-Small compass shrines honoring the siblings stand along harbor quays in [TeWhanga](../../the-world/wahda/locations/tewhanga.md) and at major desert crossroads, often bearing weathered brass astrolabes or pinned scraps of hand-drawn trail maps left by passing explorers.
+Small compass shrines honoring the siblings stand along harbor quays in [TeWhanga](../../the-world/wahda/locations/tewhanga.md) and beside desert crossroads, weighted down with cracked spyglasses, brass dividers, and scraps of paper listing safe camps left for the next traveler.
 
 ## Recent Accounts and Party Findings
 

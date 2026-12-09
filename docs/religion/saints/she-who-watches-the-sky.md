@@ -10,24 +10,17 @@
 | **Affiliation** | Giant Caravans |
 | **Public Status** | Mythological |
 
-A saint worshipped by the giants of the Eastern Mountains and recognized by the scholars of [Alhir-Alhar](../../the-world/wahda/locations/alhir-alhar.md) as a tireless sentinel of the heavens.
+A saint worshipped by the giants of the Eastern Mountains. She Who Watches the Sky is a stone formation in the form of a female giant at a cliffside in the eastern mountains, appearing to forever watch the sky. Giants consult her wisdom to divine the weather before undertaking journeys, and the scholars of [Alhir-Alhar](../../the-world/wahda/locations/alhir-alhar.md) have accepted her as a saint for her dedication and ever watchfulness, not once averting her gaze from the glory and might of [Ossu](../gods/ossu.md).
 
-> *"Her likeness is carved into the highest peaks, always facing the sun. The cliff-faces naturally funnel the wind, allowing observant navigators to predict incoming desert storms based on the exact pitch of the whistling rock."*
->
-> Zara Shamsahl, *Of Sun, Moon, and People*
+What signs she might be waiting for is unknown.
 
-## Veneration and Offerings
+> *From Of Sun, Moon, and People (c. 500 years ago):*
+> **Zara:** "Her likenesses are cut into high east ridges facing the morning sun. Experienced drovers don't bother praying for clear skies; they hold a wetted thumb up beside her stone ear-slots and listen to the pitch of the wind."
 
-Orthodox Alharans, weather forecasters, and giant caravans honor She Who Watches the Sky before setting out on mountain or desert crossings. Devotees polish high mountain stone monuments so their surfaces reflect the midday sun clearly. Artistic depictions show a colossal female giant with her head tilted upward and eyes held forever open.
+## Veneration and Weather-Watching
 
-## Sanctifying Deeds and Legacy
-
-She Who Watches the Sky stands as a massive stone formation shaped like a female giant along a sheer cliffside in the Eastern Mountains, gazing steadily upward without pause. Giants consult her wisdom to divine impending winds and storms before embarking on long journeys. Orthodox scholars of [Alhir-Alhar](../../the-world/wahda/locations/alhir-alhar.md) formally accepted her sainthood for her devotion, praising her refusal to ever avert her eyes from the glory and light of [Ossu](../gods/ossu.md). What signs she might be waiting to behold remains unknown.
-
-## Shrines and Relics
-
-Her primary landmark is the great cliffside stone formation itself, accompanied by smaller wind-carved peak statues whose whistling tones serve caravans as natural barometers days before storms arrive.
+Orthodox Alharans, weather forecasters, and giant caravans keep her high mountain carvings polished so midday light reflects clearly off the stone. Along inaccessible summits, smaller cliff faces catch prevailing gusts and whistle days before a desert storm strikes the lowlands below.
 
 ## Recent Accounts and Party Findings
 
-No recent travelers have recorded new omens from her cliffside monolith, which continues to draw caravans seeking weather guidance.
+<!-- Record mountain weather omens, cliffside carvings, or discoveries made by the party. -->

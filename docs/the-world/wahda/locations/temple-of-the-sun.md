@@ -19,8 +19,8 @@ The Temple of the Sun lies buried beneath an immense stone mountain standing alo
 </div>
 </div>
 
-> *From Of Sun, Moon, and People (Karem and Zara Shamsahl, c. 500 years ago):*
-> *"When you finally reach the stone mountain after weeks in the dunes, there are no priests waiting with collection bowls, no gilded doors, and no beds. Just millions of small desert stones, each carrying somebody's quiet wish."*
+> *Excerpt from Of Sun, Moon, and People (c. 500 years ago):*
+> "When you finally reach the stone mountain after weeks in the dunes, there are no priests waiting with collection bowls, no gilded doors, and no beds. Just millions of small desert stones, each carrying somebody's quiet wish."
 
 ## The Rhilat and the Nida'hana
 

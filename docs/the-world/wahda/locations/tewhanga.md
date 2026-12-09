@@ -9,15 +9,15 @@
 | **Climate** | Coastal / Tropical |
 | **Known Aliases** | The Glittering Gateway |
 
-TeWhanga, known as the Glittering Gateway, sits on the south-south-west coast of Wahda where the sweeping dunes of the Great Desert meet the ocean. Serving as the primary maritime port linking the central continent to the southern hemisphere, it is a wealthy cosmopolitan metropolis of a thousand white towers, blue mosaics, fine ceramics, and bioluminescent algae canals.
+TeWhanga glitters like the sea under the sun, where dunes meet water. Climbing one of the thousand white towers adorned with colorful mosaics in the harbor city, one can see for miles. Guilds haggle in deep shaded alleys, ships rock softly in the harbor, and caravans arrive and leave at all hours. Known across sea lanes as the Glittering Gateway, TeWhanga links Wahda's southern coast to the open oceans.
 
-> *From Of Sun, Moon, and People (Karem and Zara Shamsahl, c. 500 years ago):*
-> *"TeWhanga is where the desert finally takes a bath! The bathhouses, the glowing canals, the endless wine, it is a paradise, Zara."*
-> *"It is a logistical choke point, Karem. Every crate moving south passes through those docks, and the Merchant City Council takes a cut of every single one."*
+> *From Of Sun, Moon, and People (c. 500 years ago):*
+> **Karem:** "TeWhanga is where the desert finally takes a bath. And by the gods, it needed it bad. Hot volcanic springs, glowing canals, tile-makers arguing in narrow alleys, beautiful towers. It is like fate had some apologizing to do with all the sand it stuck up your ass for weeks."
+> **Zara:** "It is a toll-gate with a harbor attached, Karem. Every hull rounding the cape pays pier duty to the Merchant City Council before it clears the breakwater."
 
 ## Geography and Atmosphere
 
-White stone towers clad in glazed blue tile catch the sun by day, while canals glowing with bioluminescent algae illuminate the city's waterways after dusk. Salty sea breezes mingle with exotic spices and the sulfurous warmth rising from TeWhanga's famous geothermal bathhouses. On the Night of the Black Sky, ships remain grounded in harbor while the glowing algae canals provide the only dim light across locked-down piers.
+White stone towers clad in glazed blue tile catch the sun by day, while canals glowing with living algae light the city's waterways after dusk. Warm sulfur steam rises from geothermal bathhouses beside salt marshes and spice warehouses. On the Night of the Black Sky, vessels stay moored inside the harbor while the dim glow of the canals marks the locked piers.
 
 ## Culture and Governance
 
@@ -25,11 +25,11 @@ TeWhanga is governed by the **Merchant City Council**, a plutocratic assembly of
 
 ## Districts and Points of Interest
 
-* **The Grand Docks:** Sprawling piers hosting vessels from across Wahda, including the drydock where the damaged warship *Krakenbane* rests as the sole survivor of a northern Kraken attack.
+* **The Grand Docks:** Long stone piers hosting vessels from across Wahda, including the drydock where the damaged warship *Krakenbane* rests as the sole survivor of a northern Kraken attack.
 * **The Mosaic Quarters:** Residential towers of white stone, blue ceramic tile, and artisan workshops.
 * **The Geothermal Baths:** Volcanic bathhouses fed by subterranean heat alongside the glowing canals.
 * **Temple of a Thousand Tides:** A grand coastal temple dedicated to [Shia](../../../religion/gods/shia.md), The Thousandfold Sea.
-* **The Night Pearl Bazaar:** A sprawling nocturnal market rumored to trade in rare curiosities, secrets, and unregulated goods away from council tax collectors.
+* **The Night Pearl Bazaar:** A crowded nocturnal market rumored to trade in rare curiosities, secrets, and unregulated goods away from council tax collectors.
 
 ## Travel and Trade Routes
 

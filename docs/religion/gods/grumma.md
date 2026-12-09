@@ -19,8 +19,8 @@ Grumma is the God of Earth, Civilization, Strength, Craftsmanship, Agriculture, 
 </div>
 </div>
 
-> *From Of Sun, Moon, and People (Karem Shamsahl, c. 500 years ago):*
-> *"The priests call Grumma the Laughing God, claiming he shakes the earth when a good joke is told. I just know that if you pour a fresh pint over a cornerstone before building, your tavern won't collapse in the next tremor."*
+> *From Of Sun, Moon, and People (c. 500 years ago):*
+> **Karem:** "The priests call Grumma the Laughing God, claiming he shakes the earth when a good joke is told. I just know that if you pour a fresh pint over a cornerstone before building, your tavern stays upright in the next tremor."
 
 ## Worship, Hospitality, and Daily Rituals
 
@@ -38,7 +38,7 @@ Worship of Grumma is decentralized across stonemasons' guilds, blacksmiths' forg
 
 Mortals attribute Wahda's enduring ancient stone roads and monumental foundations to Grumma's steadiness. Popular folklore links him to [The Smallfolk King](../saints/the-smallfolk-king.md), a legendary Halfling ruler who once stole from Grumma as a jest and earned the Laughing God's favor, as well as to [The Relic](../saints/the-relic.md), an early saint blessed by Grumma whose scattered remains are foretold to reunite.
 
-In [The Lost Mountains](../../the-world/the-lost-mountains/index.md), local legend tells of the Five Pillars, five towering spires of stone where Grumma once accepted a mortal challenger's trial of strength. Their contest lasted well over a week, drawing thunderous applause from [Shia](shia.md), and the peaks still commemorate that display with rockslides and tremors.
+In [The Lost Mountains](../../the-world/the-lost-mountains/index.md), local legend tells of the Five Pillars, five towering spires of stone where Grumma once accepted a mortal challenger's trial of strength. They battled for ten days, drawing thunderous applause from [Shia](shia.md), and the peaks still commemorate that display with rockslides and tremors.
 
 ## Recent Accounts and Party Findings
 

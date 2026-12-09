@@ -10,12 +10,12 @@
 
 The Mountains of the Fringe form a sheer, ice-capped range bounding the northern and western reaches of Wahda. Towering above frozen fjords where sea monsters drag ships beneath the ice, the peaks present an unforgiving wall of rock, blizzard wind, and abandoned ancient stone tunnels.
 
-> *From Of Sun, Moon, and People (Karem and Zara Shamsahl, c. 500 years ago):*
-> *"The fjord blockades in the northern fringe make maritime trade practically impossible. They say monstrous tentacles drag entire galleons under the ice before the crew can even sound the alarm."*
+> *From Of Sun, Moon, and People (c. 500 years ago):*
+> **Zara:** "Sound the fjords with a lead-line if you must, and keep every lantern shuttered on deck. Twice off those ice cliffs my lookout saw pale tentacles thicker than a mainmast hook a brig's keel in silence."
 
 ## Geography and Fjord Hazards
 
-Surface explorers know only the outer ridges, sheer ice walls, and frozen coastal inlets. Sailing along the northern fjords is widely regarded as suicidal: survivors speak of colossal tentacles dragging vessels beneath the black water, and recent reports warn that attacks have crept closer to the shoreline. During the Night of the Black Sky, alpine storms and complete darkness isolate any expedition caught above the timberline.
+Surface explorers know only the outer ridges, sheer ice walls, and frozen coastal inlets. Sailing the northern fjords is close to suicide: survivors speak of huge tentacles dragging vessels beneath the black water, and recent reports warn that attacks have crept closer to the shoreline.
 
 ## Rumors and Censored Accounts
 

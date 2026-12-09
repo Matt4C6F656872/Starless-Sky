@@ -10,7 +10,7 @@
 The Muse of Mires is a woman said to currently walk [The Northern Principalities](../../the-world/the-northern-principalities/index.md) in disguise. Little is known about her origin or methods, yet painters, poets, and musicians across Wahda credit her for their finest works.
 
 > *Overheard in a Northern Principality printshop:*
-> *"The artisans swear the Muse wanders the world disguised as an ordinary woman. Because of that rumor, every painter and poet treats every barmaid, beggar, and traveler like royalty just in case they offend her. Whatever her true identity, she has single-handedly funded the bookbinders' guild and managed to bypass Alharan censorship tariffs."*
+> "The artisans swear the Muse wanders the world disguised as an ordinary woman. Because of that rumor, every painter and poet treats every barmaid, beggar, and traveler like royalty just in case they offend her. Whatever her true name, she has kept the bookbinders' guild flush in silver and dodged every Alharan censor tariff."
 
 ## Appearance in Alhar
 

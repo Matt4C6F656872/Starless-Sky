@@ -10,8 +10,8 @@
 
 Across civilized Wahda, the entity worshipped in secret by the **Cult of the Black Sky** is condemned in temple sermons under a single name: **The Traitor**. Among the scattered, underground cells of the cult, the same presence is whispered of as **The Savior**. Even within confiscated writings, it remains uncertain whether this figure is a distinct messenger of the Black Sky or the Black Sky itself. Because merely discussing the entity's existence is treated by [Alhir-Alhar](../../the-world/wahda/locations/alhir-alhar.md) as supreme heresy against the gods, all inquiry and seized texts are strictly regulated by the high priesthood and inquisitors and kept completely closed to the public.
 
-> *From Of Sun, Moon, and People (Zara Shamsahl, c. 500 years ago):*
-> *"Do not ask for primary sources on the Traitor in Alhar's libraries. Mention the name aloud and an Unseen Flame inquisitor will confiscate your inkwell before you finish the sentence."*
+> *From Of Sun, Moon, and People (c. 500 years ago):*
+> **Zara:** "Do not ask for primary sources on the Traitor in Alhar's libraries. Mention the name aloud and an Unseen Flame inquisitor will confiscate your inkwell before you finish the sentence."
 
 ## Prophecy and Orthodox Condemnation
 

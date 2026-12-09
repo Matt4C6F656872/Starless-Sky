@@ -4,11 +4,11 @@
 | :--- | :--- |
 | **Region** | The Great Wahda Desert |
 | **Continent** | [Wahda](../index.md) |
-| **Government** | Militaristic ([The Sharat]) |
+| **Government** | Militaristic (The Sharat) |
 | **Climate** | Arid desert |
 | **Known Aliases** | None known |
 
-The Vale is a heavily fortified stronghold of **The Sharat**, rising out of the sands of the Great Wahda Desert along the caravan approaches between [Alhir-Alhar](alhir-alhar.md) and the interior dunes. Built as a bastion of military discipline and desert defense, the fortress guards one of the world's rarest magical monuments within its foundations.
+Stronghold of The Sharat, overlooking the endless desert along the caravan approaches between [Alhir-Alhar](alhir-alhar.md) and the interior dunes. Built atop sandstone bedrock, the fortress guards one of the world's rarest magical monuments within its foundations.
 
 ## Architecture and Role
 

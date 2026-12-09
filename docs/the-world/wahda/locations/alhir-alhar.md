@@ -10,15 +10,15 @@
 | **Climate** | Arid desert |
 | **Known Aliases** | The Twin Desert Rose; Alhar (Upper Holy City) and Alhir (Lower Mercantile City) |
 
-Alhir-Alhar, known as the Twin Desert Rose, is the capital of humanity, standing deep in the north-eastern desert where a city of two and a half million souls seems impossible. Divided into two distinct halves by the Taraih Rahmatar, an inland-flowing river whose mist elevates the mood of those along its banks, the metropolis balances rigid temple authority above with thriving nocturnal trade below. Princes and kings from across Wahda trace their legitimacy to Alhir-Alhar, where tributes are gathered and customs are set.
+Alhir-Alhar, known as the Twin Desert Rose, is the capital of humanity, standing deep in the north-eastern desert where a city of two and a half million people seems impossible. Divided by the Taraih Rahmatar, an inland-flowing river whose mist elevates the mood of those along its banks, the metropolis balances strict temple authority above with busy nocturnal trade below. Princes and kings from across Wahda trace their legitimacy here, where tributes are gathered and customs are set.
 
-> *From Of Sun, Moon, and People (Karem and Zara Shamsahl, c. 500 years ago):*
-> *"If you want the true pulse of the Twin Rose, Zara, you don't look at the temples. You sit in a rooftop cafe in Alhir with a waterpipe and listen to the bazaar."*
-> *"I prefer to look at the tax ledgers. The Holy City may pray by day, Karem, but the Mercantile City funds their incense by night."*
+> *From Of Sun, Moon, and People (c. 500 years ago):*
+> **Karem:** "Wait until midnight and climb the scaffolding behind the Upper Temple roof. Sit quietly under the eaves and watch both halves of the river light up: Upper Alhar glowing like a brass lantern, Lower Alhir laughing from every rooftop garden below."
+> **Zara:** "Do not take his advice unless you fancy explaining yourself to the temple watch at sunrise. Though the view from the south pinnacle truly is worth one night in a holding cell."
 
 ## Geography and Atmosphere
 
-The Taraih Rahmatar splits the city cleanly between stone cliffside and riverbanks. **Alhar (the Upper Holy City)** rises upon mountain bedrock, bustling by day with temple bells, royal decrees, and scholarly debates, then burning with thousands of candles and torches through the night so the Palace of the Daughter of the Sun never goes dark. Across the river, **Alhir (the Lower Mercantile City)** cools off after sunset and comes alive with rooftop gardens, cushioned cafes, waterpipes, and Alharan Delights.
+The Taraih Rahmatar divides the city between mountain bedrock and riverbanks. **Alhar (the Upper Holy City)** bustles by day with discussions from the royal palace and temple chants growing louder with the heat, while **Alhir (the Lower Mercantile City)** cools off after sunset. Armed with cushions, tea, and hookahs, the inhabitants of the twin city keep good conversations in rooftop gardens and teahouses, admire the moon, and watch the Palace of the Daughter of the Sun across the water, never darkened beneath thousands of candles and torches.
 
 During the monthly Night of the Black Sky, the entire metropolis locks down. Inquisitors of the Unseen Flame patrol dark streets on foot, hunting daemons and heretics until sunrise restores solar magic.
 
@@ -35,7 +35,7 @@ Below the cliffs, Alhir serves as the primary hub of human commerce, trading in 
   * **Palace of the Daughter of the Sun:** Royal residence and court of Queen Meridia.
   * **The Scholars' Haven:** Cloistered academy for theology, law, and relic examination.
 * **Lower City (Alhir):**
-  * **The Bazaar:** The sprawling heart of Wahdan commerce. Everyday folk simply call it **The Bazaar**, official temple ledgers title it *The Court of Sun and Stone* in honor of [Ossu](../../../religion/gods/ossu.md) and [Grumma](../../../religion/gods/grumma.md), and old river charters and merchant guilds still refer to it as *The Rahmatar Terminus*.
+  * **The Bazaar:** The broad market square of lower Alhir. Everyday folk simply call it **The Bazaar**, official temple ledgers title it *The Court of Sun and Stone* in honor of [Ossu](../../../religion/gods/ossu.md) and [Grumma](../../../religion/gods/grumma.md), and old river charters and merchant guilds still refer to it as *The Rahmatar Terminus*.
   * **Caravanserai and Artisan Workshops:** Guild halls, spice warehouses, and rooftop cafes along the river.
   * **Barracks of the Sharat:** Training grounds and quarters for the desert peacekeepers.
 

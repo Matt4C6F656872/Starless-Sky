@@ -19,14 +19,14 @@ Ossu is the supreme deity of the modern pantheon and the source of [The Sun](../
 </div>
 </div>
 
-> *From Of Sun, Moon, and People (Karem Shamsahl, c. 500 years ago):*
-> *"The orthodox priests claim Ossu demands strict discipline, but the desert nomads know he simply enjoys a good glass of water evaporating in the noonday heat. He provides the light; we merely pay the tab."*
+> *From Of Sun, Moon, and People (c. 500 years ago):*
+> **Karem:** "The orthodox priests claim Ossu demands strict discipline, though the desert nomads know he simply enjoys a good glass of water evaporating in the noonday heat. He provides the light; we merely pay the tab."
 
 ## Worship and Daily Rituals
 
 Across arid cities and caravan camps alike, households mark each day by setting a glass or clay jug of fresh water outdoors in the sunlight to evaporate. In a desert world where clean water carries real cost, the ritual serves as an everyday sacrifice, giving the sun god a drink in gratitude for light and safety.
 
-The fourth intercalary holiday of the year, **The Week of the Sun** (known regionally as *Daybreak*, *The Day of Zenith*, or *The Festival of the Eternal Flame*), falls for five days after the fourth month at the height of summer. Ordinary labor halts across Wahda. Worshippers observe daytime fasting and purification rites under the open glare, then gather at dusk for street feasts, music, and athletic contests. The week also coincides with the Coronation of the Daughter of the Sun in Alhar.
+The second intercalary holiday of the year, **The Week of the Sun** (known regionally as *Daybreak*, *The Day of Zenith*, or *The Festival of the Eternal Flame*), falls for five days after the fourth month at the height of summer. Ordinary labor halts across Wahda. Worshippers observe daytime fasting and purification rites under the open glare, then gather at dusk for street feasts, music, and athletic contests. The week also coincides with the Coronation of the Daughter of the Sun in Alhar.
 
 The greatest act of devotion is **The Rhilat**, a grueling pilgrimage across the Great Wahda Desert toward the uninhabited stone mountain that buries the [Temple of the Sun](../../the-world/wahda/locations/temple-of-the-sun.md). Travelers search the sands for a personal wish-stone and lay it upon the mountain's slopes, offering their prayers upward to Ossu.
 

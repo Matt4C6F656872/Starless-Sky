@@ -7,17 +7,17 @@
 | **Inhabitants** | Awakened Leshies; avoided by coastal Half-Elves |
 | **Climate** | Dense tropical rainforest |
 
-Rere is the continent-sized central jungle island encircled by the outer archipelago of [Gahere](gahere.md). So vast is its emerald canopy that when a ship's lookout first spots the tree line on the horizon, seven full days of sailing with favorable winds remain before reaching shore. Within the interior, compass needles spin wild, gravity loses its grip, and ancient plant spirits walk beneath a glowing colossal tree.
+Rere is the huge central jungle island ringed by the outer shores of [Gahere](gahere.md). When a ship's lookout first spots its canopy on the horizon, seven full days of sailing with favorable winds remain before touching beach. Inside, compasses spin uselessly, patches of earth float above the trees, and few outsiders return from the deep woods.
 
 ## Geography and Anomalies
 
-* **Magnetic Instability:** Intense magnetic currents across the interior render standard navigation compasses useless, forcing mariners to steer by deep currents and glowing jellyfish migrations.
-* **The Reverse-Gravity Isles:** Massive chunks of jungle earth float suspended high above the forest floor, held aloft by titanic vines and anomalous forces.
-* **The Glowing Heart:** Explorers who venture toward the interior speak of a blinding light radiating from the exact center of the jungle, drawing wildlife toward the colossal tree known as **The Eldertree**.
+* **Spinning Compasses:** Ships near Rere lose true magnetic north completely, forcing mariners to steer by deep ocean currents and glowing jellyfish migrations.
+* **The Floating Clearings:** Broad slabs of jungle earth hang suspended high above the forest floor, hauled skyward by thick vines and anomalous forces.
+* **Light at the Center:** Explorers who venture inland report a blinding glow radiating from the exact center of Rere, drawing jungle beasts toward a towering tree called **The Eldertree**.
 
 ## Inhabitants and Boundaries
 
-Coastal Half-Elves live peacefully near the shores and welcome wandering **Leshies**, ageless plant-like spirits native to Rere, yet maintain a strict taboo against entering the deep interior jungle. Sailors and locals alike attribute strange interior visions to hallucinogenic jungle fruits, the guardian presence known as [The Living Memory](../../../religion/saints/the-living-memory.md), or whispers of ancient spirits protecting the heart of the island.
+Coastal Half-Elves live peacefully along the beaches and welcome wandering **Leshies**, awakened plant spirits native to the woods, yet strictly forbid entering the deep interior. Sailors blame strange jungle visions on hallucinogenic fruits, the guardian known as [The Living Memory](../../../religion/saints/the-living-memory.md), or older spirits guarding the center of the island.
 
 ## Recent Accounts and Party Findings
 
