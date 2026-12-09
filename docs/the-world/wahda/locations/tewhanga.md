@@ -13,7 +13,7 @@ TeWhanga glitters like the sea under the sun, where dunes meet water. Climbing o
 
 > *From Of Sun, Moon, and People (c. 500 years ago):*
 > **Karem:** "TeWhanga is where the desert finally takes a bath. And by the gods, it needed it bad. Hot volcanic springs, glowing canals, tile-makers arguing in narrow alleys, beautiful towers. It is like fate had some apologizing to do with all the sand it stuck up your ass for weeks."
-> **Zara:** "It is a toll-gate with a harbor attached, Karem. Every hull rounding the cape pays pier duty to the Merchant City Council before it clears the breakwater."
+> **Zara:** "I spent ten years watching those white mosaic towers from past the harbor breakwater, wondering how many warships the Council would send out if I tried to drop anchor. Walking the canal steps at dusk without a bounty on my rigging still feels like a second life."
 
 ## Geography and Atmosphere
 
